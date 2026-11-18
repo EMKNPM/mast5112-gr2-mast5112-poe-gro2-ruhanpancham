@@ -7,7 +7,8 @@
 *Project:* Chef's Menu Manager  
 *Application Type:* React Native Mobile Application  
 *Platform:* Android  
-*Development Environment:* Visual Studio Code  
+*Development Environment:* Visual Studio Code 
+YOUTUBE VID https://youtu.be/b2-F9Ixn9To?si=NEefTdToBwRlCC0i
 
 ---
 
